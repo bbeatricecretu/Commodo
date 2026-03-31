@@ -1,0 +1,47 @@
+# Environment files
+.env
+**/.env
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Flutter / Dart generated files
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec_overrides.yaml
+
+# Build outputs
+build/
+**/build/
+out/
+**/out/
+
+# Android / Gradle
+.gradle/
+**/.gradle/
+**/.gradle-user/
+local.properties
+captures/
+
+# iOS / CocoaPods / Flutter generated
+Pods/
+**/Pods/
+.symlinks/
+**/.symlinks/
+**/Flutter/ephemeral/
+**/flutter/ephemeral/
+
+# Generated plugin files
+GeneratedPluginRegistrant.*
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+*.log
+build_log*.txt
